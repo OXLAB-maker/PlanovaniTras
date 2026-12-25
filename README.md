@@ -1,6 +1,6 @@
 # Plánování tras autobusů
 
-Interní webová aplikace pro plánování náhradní autobusové dopravy na uzavřených železničních tratích.
+Interní webová aplikace pro plánování náhradní autobusové dopravy.
 Dispečer v ní sestaví linku z bodů na mapě, spočítá délky a časy jízdy, přidá spoje a vygeneruje
 jízdní řád připravený k tisku nebo exportu do XLS.
 
