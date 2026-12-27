@@ -4,7 +4,7 @@ Interní webová aplikace pro plánování náhradní autobusové dopravy.
 Plánovač v ní sestaví linku z bodů na mapě, spočítá délky a časy jízdy, přidá spoje a vygeneruje
 jízdní řád připravený k tisku nebo exportu do XLS. Čtenáři mohou plány procházet bez možnosti změn.
 
-> Tento README je stručná prezentace projektu. Technický popis a návod k instalaci jsou v dalších souborech repozitáře.
+> Tento README je stručná prezentace projektu. Technický popis a návod k instalaci jsou v dalších souborech privátního repozitáře.
 
 ## Co aplikace umí
 
