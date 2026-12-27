@@ -16,12 +16,14 @@ jízdní řád připravený k tisku nebo exportu do XLS. Čtenáři mohou plány
 - **Typ úseku** u každého bodu (v obci, mimo obec, dálnice). Podle obcí se určí automaticky, dá se ručně přepsat.
 - **Kopie trasy** pro opakující se výluky: vznikne nová, zatím neuložená linka.
 - **Rozpracovaná linka** se ukládá na server, takže přežije obnovení stránky.
+- **Sdílený odkaz** na linku pro čtenáře, který linku jen prohlíží a nemůže ji měnit.
 
 **Spoje a jízdní řád**
 - **Spoje** s časem startu. Časy zastávek a km spoje se dopočítají. Cena se počítá z ceny za km.
 - Upozornění na **duplicitní odjezdy a překryvy spojů** (uložení to neblokuje).
 - **Jízdní řád** s textem pod tabulkou (globální výchozí text, který lze u linky upravit), tisk a export do XLS se stylováním.
 - **Tisk přehledu trasy do PDF**: body s km a minutami, tabulka spojů s časy, km a cenou.
+- **Atributy spojů** (pracovní dny, sobota, neděle a svátky, bezbariérový spoj, jiná trasa, čísla) z knihovny atributů. Přiřazují se ke spojům a jsou vidět v jízdním řádu, v tisku, v exportu do XLS i v přehledu trasy, vždy s legendou.
 
 **Historie verzí**
 - Každá uložená změna vytvoří verzi, pokud se obsah opravdu změnil. Drží se posledních 20 verzí.
@@ -32,7 +34,7 @@ jízdní řád připravený k tisku nebo exportu do XLS. Čtenáři mohou plány
 - Vyhledávání podle názvu a obce. Zastávku nelze smazat, dokud je použitá v nějaké trase.
 
 **Přehled a nastavení**
-- **Přehled** s počty, součtem km a ceny spojů a položkami ke kontrole (končící platnost, linka bez spojů, body bez zastávky, neaktuální výpočet).
+- **Úvodní stránka** s popisem aplikace a postupem práce (přístupná i bez přihlášení). **Přehled** je na samostatné adrese a obsahuje počty, součet km a ceny spojů a položky ke kontrole (končící platnost, linka bez spojů, body bez zastávky, neaktuální výpočet).
 - **Globální nastavení** pro administrátora: výchozí text jízdního řádu, rychlosti, zoom kolečkem v mapě, kontakt na správce a odeslání testovacího e-mailu.
 
 **Účty**
@@ -49,8 +51,8 @@ jízdní řád připravený k tisku nebo exportu do XLS. Čtenáři mohou plány
 
 | Role | Co může |
 |------|---------|
-| **Administrátor** | Vše: správa uživatelů, nastavení, logy, úpravy tras a zastávek |
-| **Plánovač** | Trasy, zastávky, mapa, nastavení, historie verzí |
+| **Administrátor** | Vše: správa uživatelů, nastavení, logy, úpravy tras a zastávek. Roli prvního správce nemění nikdo, roli ostatních správců mění jen první správce |
+| **Plánovač** | Trasy, zastávky, mapa, atributy jízdního řádu, nastavení, historie verzí |
 | **Čtenář** | Přehled, seznam tras a jízdní řád jen ke čtení (náhled, tisk, XLS). Bez úprav |
 
 ## Bezpečnost a právo
